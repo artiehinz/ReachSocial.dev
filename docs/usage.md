@@ -48,8 +48,10 @@ and revocation in the workspace.
 
 ## Credit packs and batches
 
-Buy Starter ($10 / 10 USDC for 1,000 calls), Growth ($50 / 50 USDC for 10,000),
-or Scale ($100 / 100 USDC for 25,000) inside the workspace. Card payments are
+Buy Starter ($10 for 1,000 calls, $0.01/call), Growth ($50 for 10,000,
+$0.005/call, 50% off), or Scale ($100 for 25,000, $0.004/call, 60% off)
+inside the workspace. Discounts are compared with Pay per Call at $0.01/call.
+Packs accept card or native USDC on Base. Card payments are
 processed by InstaGet. Purchased credit never expires; no automatic top-ups.
 Anonymous USDC packs save a private spending/recovery capability before payment
 and work across APIs without signup.
@@ -57,13 +59,13 @@ and work across APIs without signup.
 Mixed batches support 1–1,000 items within a 1 MiB request. Quote with
 `POST /v1/batches/quote`, submit with `POST /v1/batches`, then poll progress,
 paginate results or download NDJSON. Set `maximum_credits=0` for Free-only batches.
-Direct keyless USDC batches cost 0.05 USDC per item with one quoted payment.
+Direct keyless USDC batches cost 0.01 USDC per item with one quoted payment.
 Cancellation stops undispatched items and preserves reusable unused value.
 See [typed batch contracts](https://reachsocial.dev/openapi.json).
 
 ## Keyless USDC calls
 
-An x402-compatible client and wallet can pay **0.05 native USDC on Base** per call,
+An x402-compatible client and wallet can pay **0.01 native USDC on Base** per call,
 without an account or API key. Save a different request key for each new task:
 
 ```bash
