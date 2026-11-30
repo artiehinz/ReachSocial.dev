@@ -17,14 +17,16 @@ Connect once and get JSON your app or AI agent can use.
 
 **Verify your email for 100 free successful calls, once.** No card or wallet needed. Your email-verified ReachSocial account gets one API key for all 15 public APIs.
 
-| Credit pack | Card or native USDC on Base | Successful calls |
-|---|---|---:|
-| Starter | $10 / 10 USDC | 1,000 |
-| Growth | $50 / 50 USDC | 10,000 |
-| Scale | $100 / 100 USDC | 25,000 |
+| Option | Price | Successful calls | Price per call | Discount vs Pay per Call |
+|---|---:|---:|---:|---:|
+| Starter | $10 | 1,000 | $0.01 | Same rate |
+| Growth | $50 | 10,000 | $0.005 | 50% |
+| Scale | $100 | 25,000 | $0.004 | 60% |
+| Pay per Call | $0.01 | 1 | $0.01 | — |
 
-Purchased credits never expire. No subscriptions or automatic top-ups.
-Keyless x402 calls cost **0.05 USDC per successful call** on Base, with no account or API key.
+Prepaid packs accept card or native USDC on Base. Purchased credits never expire.
+No subscriptions or automatic top-ups. Pay per Call uses keyless x402 on Base
+at **0.01 USDC per successful call**, with no account or API key.
 
 [**Start free**](https://reachsocial.dev/app) | [Available APIs](https://reachsocial.dev/catalog) | [Pricing](https://reachsocial.dev/pricing) | [API docs](https://reachsocial.dev/docs/api)
 
