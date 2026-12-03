@@ -30,7 +30,18 @@ at **0.01 USDC per successful call**, with no account or API key.
 
 [**Start free**](https://reachsocial.dev/app) | [Available APIs](https://reachsocial.dev/catalog) | [Pricing](https://reachsocial.dev/pricing) | [API docs](https://reachsocial.dev/docs/api)
 
-### Give your agent the link
+### Connect an MCP client
+
+Add `https://reachsocial.dev/mcp/` as a remote Streamable HTTP server.
+Sign in through the client's OAuth flow and choose **Use Free calls only**.
+API-key clients can use a scoped ReachSocial key in their protected
+authentication settings. [Setup for Codex, Claude Code and Cursor](https://reachsocial.dev/docs/api#other-agents)
+
+Wallet-based HTTP clients can discover the public Pay per Call routes through
+the [x402 directory](https://reachsocial.dev/.well-known/x402) and read each
+route's request format in [OpenAPI](https://reachsocial.dev/openapi.json).
+
+### Give your HTTP agent the link
 
 Copy this into your AI agent:
 
