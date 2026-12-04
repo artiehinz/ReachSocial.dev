@@ -30,6 +30,18 @@ at **0.01 USDC per successful call**, with no account or API key.
 
 [**Start free**](https://reachsocial.dev/app) | [Available APIs](https://reachsocial.dev/catalog) | [Pricing](https://reachsocial.dev/pricing) | [API docs](https://reachsocial.dev/docs/api)
 
+### Use ReachSocial with an agent
+
+Install the [ReachSocial skill](skills/reachsocial/SKILL.md) in a compatible agent:
+
+```sh
+npx skills add artiehinz/ReachSocial.dev --skill reachsocial
+```
+
+Then connect the server below. Try asking your agent to read five recent posts
+from a public channel you choose, deduplicate them and return a source-linked
+brief using free calls only.
+
 ### Connect an MCP client
 
 Add `https://reachsocial.dev/mcp/` as a remote Streamable HTTP server.
